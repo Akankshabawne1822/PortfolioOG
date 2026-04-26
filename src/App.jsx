@@ -62,7 +62,7 @@ function App() {
         <SkillSection />
         <Projects />
         <ContactMe />
-        <Another />
+        {/* <Another /> */}
       </div>
 
       {/* Footer */}

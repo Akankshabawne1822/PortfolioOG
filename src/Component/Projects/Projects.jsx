@@ -1,73 +1,108 @@
-import React from 'react'
+import React from "react";
+import { FaReact, FaJava, FaDocker } from "react-icons/fa";
+import { SiTailwindcss, SiFirebase, SiMongodb, SiSpringboot } from "react-icons/si";
 
 function Projects() {
+  const projects = [
+    {
+      title: "Hospital Management",
+      icon: <FaReact className="text-cyan-400" />,
+      desc: "Healthcare platform using React, Tailwind & Firebase for real-time booking.",
+      img: "https://via.placeholder.com/400x200",
+      tech: [
+        <FaReact className="text-cyan-400" />,
+        <SiTailwindcss className="text-sky-400" />,
+        <SiFirebase className="text-yellow-400" />,
+      ],
+    },
+    {
+      title: "Photography Portfolio",
+      icon: <FaReact className="text-cyan-400" />,
+      desc: "Modern photography showcase using React & Tailwind.",
+      img: "https://via.placeholder.com/400x200",
+      tech: [
+        <FaReact className="text-cyan-400" />,
+        <SiTailwindcss className="text-sky-400" />,
+      ],
+    },
+    {
+      title: "FoodNFun Backend",
+      icon: <FaJava className="text-red-400" />,
+      desc: "Microservices backend using Java, Spring Boot & Docker.",
+      img: "https://via.placeholder.com/400x200",
+      tech: [
+        <FaJava className="text-red-400" />,
+        <SiSpringboot className="text-green-400" />,
+        <SiMongodb className="text-green-500" />,
+        <FaDocker className="text-blue-400" />,
+      ],
+    },
+    {
+      title: "FoodNFun Backend",
+      icon: <FaJava className="text-red-400" />,
+      desc: "Microservices backend using Java, Spring Boot & Docker.",
+      img: "https://via.placeholder.com/400x200",
+      tech: [
+        <FaJava className="text-red-400" />,
+        <SiSpringboot className="text-green-400" />,
+        <SiMongodb className="text-green-500" />,
+        <FaDocker className="text-blue-400" />,
+      ],
+    },
+  ];
+
   return (
-    <div>Projects
+    <section className="py-20 px-6 max-w-6xl mx-auto">
+      <h2 className="text-4xl font-bold text-center mb-12 text-white">
+        My Projects
+      </h2>
 
-         <section id="projects" className="py-20 max-w-6xl mx-auto px-6">
-              <h2 className="text-3xl font-bold text-center mb-8 text-white">Projects</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                
-                {/* Project 1 */}
-                <div className="bg-white rounded-xl shadow-lg p-6">
-                  <img
-                    src="https://via.placeholder.com/400x200"
-                    alt="Hospital Management Website"
-                    className="rounded-lg"
-                  />
-                  <h3 className="mt-4 text-xl font-semibold">Hospital Management Website</h3>
-                  <p className="mt-2 text-gray-600">
-                    Developed a responsive healthcare platform using React, Tailwind CSS, and Firebase for real-time booking and data handling.
-                  </p>
-                  <p className="mt-2 text-sm text-gray-500">Tech Stack: React, Material UI, Tailwind CSS, Firebase</p>
-                </div>
+      <div className="grid md:grid-cols-2 gap-10">
+        {projects.map((p, i) => (
+          <div
+            key={i}
+            className="bg-[#0f172a] border border-white/10 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-500 hover:-translate-y-2"
+          >
+            {/* Image */}
+            <img
+              src={p.img}
+              alt={p.title}
+              className="w-full h-48 object-cover"
+            />
 
-                {/* Project 2 */}
-                <div className="bg-white rounded-xl shadow-lg p-6">
-                  <img
-                    src="https://via.placeholder.com/400x200"
-                    alt="Photography Portfolio Website"
-                    className="rounded-lg"
-                  />
-                  <h3 className="mt-4 text-xl font-semibold">Photography Portfolio Website</h3>
-                  <p className="mt-2 text-gray-600">
-                    Created a modern and minimal photography showcase site for SK Film Production using React and Tailwind for optimal performance.
-                  </p>
-                  <p className="mt-2 text-sm text-gray-500">Tech Stack: React, Tailwind CSS, Material UI</p>
-                </div>
-
-                {/* Project 3 */}
-                <div className="bg-white rounded-xl shadow-lg p-6">
-                  <img
-                    src=""
-                    alt="FoodNFun"
-                    className="rounded-lg"
-                  />
-                  <h3 className="mt-4 text-xl font-semibold">FoodNFun – Microservices Based Calories System</h3>
-                  <p className="mt-2 text-gray-600">
-                    Backend system built with Java and Spring Boot to manage calorie data with centralized logging and Dockerized microservices.
-                  </p>
-                  <p className="mt-2 text-sm text-gray-500">Tech Stack: Java, Spring Boot, MongoDB, Docker</p>
-                </div>
-
-                 {/* Project 4 */}
-                <div className="bg-white rounded-xl shadow-lg p-6">
-                  <img
-                    src=""
-                    alt="FoodNFun"
-                    className="rounded-lg"
-                  />
-                  <h3 className="mt-4 text-xl font-semibold">FoodNFun – Microservices Based Calories System</h3>
-                  <p className="mt-2 text-gray-600">
-                    Backend system built with Java and Spring Boot to manage calorie data with centralized logging and Dockerized microservices.
-                  </p>
-                  <p className="mt-2 text-sm text-gray-500">Tech Stack: Java, Spring Boot, MongoDB, Docker</p>
-                </div>
-
+            {/* Content */}
+            <div className="p-6">
+              
+              {/* TITLE WITH ICON */}
+              <div className="flex items-center gap-3">
+                <span className="text-2xl">{p.icon}</span>
+                <h3 className="text-xl font-semibold text-white">
+                  {p.title}
+                </h3>
               </div>
-            </section>
-    </div>
-  )
+
+              <p className="text-gray-400 mt-2">
+                {p.desc}
+              </p>
+
+              {/* TECH ICONS */}
+              <div className="flex gap-4 mt-4 text-2xl">
+                {p.tech.map((icon, index) => (
+                  <span
+                    key={index}
+                    className="hover:scale-125 transition duration-300"
+                  >
+                    {icon}
+                  </span>
+                ))}
+              </div>
+
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
 }
 
-export default Projects
+export default Projects;

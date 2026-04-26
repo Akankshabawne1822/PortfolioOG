@@ -135,11 +135,11 @@ export default function VideoPlayer({
                 aria-label={playing ? "Pause" : "Play"}
               >
                 {playing ? (
-                  <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                  <svg xmlns="public/Resourses/Screen Recording 2026-04-26 143810.mp4" className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M6 6h4v12H6zM14 6h4v12h-4z" />
                   </svg>
                 ) : (
-                  <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                  <svg xmlns="public/Resourses/Screen Recording 2026-04-26 143810.mp4" className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M8 5v14l11-7z" />
                   </svg>
                 )}
@@ -192,7 +192,7 @@ export default function VideoPlayer({
                   className="p-2 rounded-md bg-white/10 hover:bg-white/20"
                   aria-label="Fullscreen"
                 >
-                  <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+                  <svg xmlns="public/Resourses/video/ScreenRecording2026-04-26143810.mp4" className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M7 14H5v5h5v-2H7v-3zm12 5h-3v2h5v-5h-2v3zM7 5h3V3H5v5h2V5zm9 0h3v3h2V3h-5v2z" />
                   </svg>
                 </button>
